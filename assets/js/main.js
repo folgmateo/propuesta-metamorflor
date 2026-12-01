@@ -1,4 +1,4 @@
-/* MetamorFlor · propuesta v2. Interacciones.
+/* MetamorFlor · propuesta v2.1. Interacciones.
    - Una sola fuente de reloj: el ticker de GSAP. Lenis solo con puntero fino (escritorio).
    - Con prefers-reduced-motion: sin giro, sin scrub, sin parallax, sin marquee en marcha;
      el anillo 360° es una rejilla estática y todo el contenido queda visible.
@@ -36,6 +36,17 @@
     setPaused(pauseBtn.getAttribute('aria-pressed') !== 'true');
   });
   if (reduce) setPaused(true);
+
+  // Giro continuo del medallón del hero: pausa accesible (WCAG 2.2.2)
+  var spinBtn = document.querySelector('[data-pause-spin]');
+  var spinBox = spinBtn.parentNode;
+  var spinLabel = spinBtn.querySelector('span:last-child');
+  spinBtn.addEventListener('click', function () {
+    var p = spinBtn.getAttribute('aria-pressed') !== 'true';
+    spinBox.classList.toggle('is-paused', p);
+    spinBtn.setAttribute('aria-pressed', String(p));
+    spinLabel.textContent = p ? 'Reproducir el giro' : 'Pausar el giro';
+  });
 
   // Revelado escalonado, una sola vez
   var reveals = document.querySelectorAll('.reveal');
@@ -109,17 +120,17 @@
     scrollTrigger: { trigger: '.medal', start: 'top top', end: 'bottom bottom', scrub: 0.6 }
   });
 
-  // 4. Tarjetas con inclinación 3D (solo puntero fino)
+  // 4. Inclinación 3D de tarjetas (solo puntero fino): tarjetas de oferta y ocasiones
   if (fine) {
-    document.querySelectorAll('.tilt').forEach(function (card) {
-      var rx = gsap.quickTo(card, 'rotationX', { duration: 0.6, ease: 'power3' });
-      var ry = gsap.quickTo(card, 'rotationY', { duration: 0.6, ease: 'power3' });
-      card.addEventListener('pointermove', function (e) {
-        var r = card.getBoundingClientRect();
-        ry(((e.clientX - r.left) / r.width - 0.5) * 12);
-        rx(-((e.clientY - r.top) / r.height - 0.5) * 12);
+    document.querySelectorAll('[data-tilt]').forEach(function (el) {
+      var rx = gsap.quickTo(el, 'rotationX', { duration: 0.6, ease: 'power3' });
+      var ry = gsap.quickTo(el, 'rotationY', { duration: 0.6, ease: 'power3' });
+      el.addEventListener('pointermove', function (e) {
+        var r = el.getBoundingClientRect();
+        ry(((e.clientX - r.left) / r.width - 0.5) * 10);
+        rx(-((e.clientY - r.top) / r.height - 0.5) * 10);
       });
-      card.addEventListener('pointerleave', function () { rx(0); ry(0); });
+      el.addEventListener('pointerleave', function () { rx(0); ry(0); });
     });
   }
 

@@ -16,7 +16,7 @@ Sitio de muestra no oficial. Los textos salen de las redes públicas de MetamorF
 | Lema "Flores · Vinos · Quesos" (hero) y "Flores - Vinos - Quesos" (pie) | Lema del logo (el pie lo conserva con guiones, como en el logo) |
 | "Hay emociones que las palabras no siempre logran expresar… pero las flores sí." | Publicación de Facebook |
 | "Cuando inicié Metamorflor, soñaba con crear algo más que una floristería…" (manifiesto) | Publicación de Facebook, citada completa |
-| "Cada arreglo que sale de Metamorflor lleva una parte de nuestra historia…" | Publicación de Facebook |
+| "Cada arreglo que sale de Metamorflor lleva una parte de nuestra historia…" | Publicación de Facebook. En la versión 2.1 ya no aparece en la página: el medallón usa el manifiesto para no repetir la idea. |
 | "Flores premium. Vinos seleccionados. Detalles que hablan por ti." (encabezado de la sección Lo que ofrecemos) | Publicación de Facebook |
 | "Arreglos florales y ramos premium, pensados para cada momento." · "Vinos seleccionados con cuidado para acompañar la celebración." · "Tablas de quesos para acompañar tus flores y vinos." | Resumen de lo que ofrecen (arreglos, vinos, tablas de quesos) según Facebook. Son frases redactadas para la muestra, no citas. El texto de quesos no afirma personalización, que no está confirmada. |
 | "Porque no se trata solo de regalar flores. Se trata de hacer sentir especial a alguien." | Publicación de Facebook |
@@ -37,7 +37,6 @@ Sitio de muestra no oficial. Los textos salen de las redes públicas de MetamorF
 | Favicon y touch icon | `assets/favicon.png`, `assets/apple-touch-icon.png` (del logo real) |
 | Galería, tarjetas de Lo que ofrecemos | Marcadores "Foto de ejemplo" (degradado vino/rosa, sin fotografías) |
 | "Espacios reservados para las fotos de sus arreglos." (subtítulo de Galería) | Redacción de la muestra. No afirma que la marca no tenga fotos. |
-| Números 01, 02, 03 en las tarjetas | Decorativos (orden de presentación); no son datos. |
 | Ornamentos (mariposa, pétalos), ondas del lago, iconos de redes, "Desliza" | Dibujos SVG y texto de interfaz propios de la muestra. |
 
 ## Versión 2: textos nuevos y origen
@@ -47,7 +46,10 @@ Sitio de muestra no oficial. Los textos salen de las redes públicas de MetamorF
 | Titular de la banda: "Flores · Vinos · Quesos" (repetido) y botón "Pausar la banda" / "Reproducir la banda" | Lema del logo; texto de interfaz propio |
 | "Flores, vinos y quesos, en una sola vuelta." y "Arreglos florales y ramos premium, vinos seleccionados y tablas de quesos. Desliza para girar la colección." | Redacción propia que reúne las frases de la tabla de arriba. "Desliza" es texto de interfaz. |
 | Etiquetas del anillo 360°: Flores, Vinos, Quesos, Aniversarios, Cumpleaños, Sorpresas, Día de la Madre, A la medida | Categorías de la descripción y publicaciones de Facebook (ver ocasiones) |
-| "Nuestra historia, en cada arreglo." (titular del medallón) | Redacción propia, basada en la publicación "Cada arreglo que sale de Metamorflor lleva una parte de nuestra historia…" |
+| "Detrás de cada arreglo." (titular del medallón, versión 2.1; sustituye a "Nuestra historia, en cada arreglo.") | Redacción propia de titular corto. Sin cita nueva. |
+| "Cuando inicié Metamorflor, soñaba con crear algo más que una floristería…" (cuerpo del medallón, versión 2.1) | Manifiesto de la publicación de Facebook (ver la primera tabla). Se cita tal cual hasta los puntos suspensivos. |
+| Iconos de línea del anillo 360°, de las ocasiones, de la galería y de las tarjetas: flor, copa de vino, cuña de queso, corazón, pastel con vela, regalo, lazo y destello | Dibujos SVG propios para esta versión, no logos de terceros. Son ilustraciones genéricas para los marcadores "Foto de ejemplo". |
+| Fondo de vino, resplandores magenta y dorados, bloque crema de Ocasiones y tramas de marco | Gradientes CSS y SVG propios; no son fotografías ni marcas. |
 | "Galería" (titular) y "Espacios reservados para las fotos de sus arreglos." | Nombre de sección y subtítulo de la tabla de arriba |
 | Titulares de ocasiones: Aniversarios, Cumpleaños, Sorpresas, Simplemente porque sí, Día de la Madre, A la medida | Descripción de Facebook y publicación del Día de la Madre |
 | "Visítanos en Panajachel" | Redacción propia; la dirección viene de Facebook |
